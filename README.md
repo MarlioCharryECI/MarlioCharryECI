@@ -10,7 +10,7 @@
 
 <!-- REPLACE: edit the lines= parameter to change the typing animation -->
 <a href="https://github.com/MarlioCharryECI">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Interfaces+people+actually+enjoy+using.;React+·+TypeScript+·+Tailwind+CSS;Design-driven.+Detail-obsessed.;From+pixel+to+production." alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Interfaces+people+actually+enjoy+using.;React+%C2%B7+TypeScript+%C2%B7+Tailwind+CSS;Design-driven.+Detail-obsessed.;From+pixel+to+production." alt="typing animation" />
 </a>
 
 <br/><br/>
@@ -19,7 +19,7 @@
 <img src="https://img.shields.io/badge/Frontend_Engineer-0b1120?style=for-the-badge&logo=react&logoColor=22d3ee" alt="Frontend Engineer" />
 <img src="https://img.shields.io/badge/Full_Stack-0b1120?style=for-the-badge&logo=typescript&logoColor=8b5cf6" alt="Full Stack" />
 <img src="https://img.shields.io/badge/Based_in-Colombia-2563eb?style=for-the-badge&labelColor=0b1120" alt="Colombia" />
-<img src="https://img.shields.io/badge/Systems_Engineering-2023–2027-8b5cf6?style=for-the-badge&labelColor=0b1120" alt="Systems Engineering" />
+<img src="https://img.shields.io/badge/Systems_Engineering-2023%E2%80%932027-8b5cf6?style=for-the-badge&labelColor=0b1120" alt="Systems Engineering" />
 
 <br/><br/>
 
